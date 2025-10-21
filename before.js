@@ -1,5 +1,6 @@
 // shoppingCart.js
 // A very ugly, mixed-style shopping cart implementation
+// BEFORE
 
 let cart = [];
 let discountApplied = false;
